@@ -7,6 +7,8 @@ node_modules/
 !package.json
 !package-lock.json
 !tsconfig.json
+!tsconfig.*.json
+!components.json
 !scripts/package.json
 *.json:Zone.Identifier
 *.Zone.Identifier

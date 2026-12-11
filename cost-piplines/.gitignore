@@ -1,0 +1,63 @@
+# Dependencies
+node_modules/
+
+# Secrets 
+.env
+*.json
+!package.json
+!package-lock.json
+!tsconfig.json
+!scripts/package.json
+*.json:Zone.Identifier
+*.Zone.Identifier
+
+#report data
+data/
+
+# Generated reports
+AWSReports/
+AzureDashboardReports/
+AzureUsageReports/
+AzureAnomalyAlerts/
+cost-dashboard/*.html
+cost-dashboard/*.pdf
+cost-dashboard/preview_email_body.html
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*.log
+logs/
+src/**/logs/
+.vscode/
+
+# Local data & debug dumps
+*.csv
+*-snapshots.json
+src/debug-snapshots.json
+
+# Scratch & prototype scripts
+src/azure_anomaly_alert.js
+src/azure_billing_data_fetch_script_proto.js
+src/azure_storage_access_check.js
+src/azure_storage_access_check_raw.js
+src/azure_storage_inspect_focus_export.js
+src/debugUsageData.js
+src/fetch_data/cleanupDuplicateUsageData.js
+src/fetch_data/ingest-dedup-patch.js
+src/fetch_data/ingest-focus-export-v2.js
+src/fetch_data/ingest-focus-export.js
+src/fetch_data/print_accounts.js
+
+da-work/
+env/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+/generated/prisma
+certs/
+*.pfx
+*.crt
+*.key

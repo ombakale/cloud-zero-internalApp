@@ -1,0 +1,9 @@
+﻿da-work/
+output/
+venv/
+env/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*_Zone.Identifier

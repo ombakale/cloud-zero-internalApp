@@ -20,6 +20,7 @@ AzureDashboardReports/
 AzureUsageReports/
 AzureAnomalyAlerts/
 cost-dashboard/*.html
+!cost-dashboard/index.html
 cost-dashboard/*.pdf
 cost-dashboard/preview_email_body.html
 
